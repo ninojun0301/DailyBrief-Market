@@ -1,0 +1,270 @@
+{
+  "hero_headline": "加密延续反弹，黄金承压，工业富联小幅回落",
+  "daily_overview": "工业富联报38.38元、跌0.78%，五日仍涨3.79%，并公告与鼎捷数智部分股东续签一致行动协议。黄金受美联储鹰派立场压制，现货报3657.75美元、跌2.06%，日本央行年内第三次加息再抬升全球利率。加密延续反弹，BTC涨2.91%至47032美元，ETH涨3.37%至1565.82美元，SOL涨4.07%至60.04美元；但全年加密被盗超90亿美元创纪录，欧盟启用对吉尔吉斯斯坦加密反规避工具。AI数据中心冷却设计亦受关注。",
+  "tech_briefs": [
+    {
+      "title": "中亚AI数据中心水耗问题取决于前期设计",
+      "url": "https://thediplomat.com/2026/12/central-asias-data-center-water-problem-is-a-design-choice/",
+      "source": "The Diplomat",
+      "summary": "分析指出中亚多数AI数据中心仍处于设计阶段，冷却方案与用水信息披露将决定后续水资源压力；对液冷等服务器散热环节选型有参考意义，属观点类文章，非事件性消息。",
+      "importance": 4
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "加密资产被盗规模升至逾90亿美元创新高",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "研究人员统计全年加密资产被盗规模突破90亿美元创纪录，其中大部分与Binance遭63亿美元窃取有关；另有报道称一家初创公司事前曾就交易平台防护发布建议。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "美联储发布12月FOMC声明与季度经济预测",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "美联储（官方）",
+      "summary": "美联储官网发布12月8-9日FOMC会议声明，并同步发布政策制定者经济预测，内容涉及通胀与利率路径；这是黄金与实际利率定价的核心官方依据（信息来自美联储官网两份发布）。",
+      "importance": 8
+    },
+    {
+      "title": "日本央行年内第三次加息，为1989年来最多",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "日本央行再次上调政策利率，为2026年内第三次加息，也是1989年以来加息次数最多的一年，反映其应对通胀的收紧取向，对全球流动性与黄金定价有潜在影响。",
+      "importance": 7
+    },
+    {
+      "title": "FT：沃什抗通胀立场对市场构成压力",
+      "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "summary": "FT分析认为，现任美联储主席沃什已表明即使面对华尔街与特朗普的反对仍将坚持抗通胀，市场关注利率维持更久的前景，对黄金与风险资产估值形成制约。",
+      "importance": 7
+    },
+    {
+      "title": "工业富联与鼎捷数智部分股东续签一致行动协议",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202612091832528016.html",
+      "source": "工业富联公告（交易所披露）",
+      "summary": "工业富联（601138）发布公告，与鼎捷数智部分股东续签一致行动协议，属公司公告类事项；快照显示该股报38.38元、日内跌0.78%，近五日累计涨3.79%。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "欧盟启用加密反规避工具，首指吉尔吉斯斯坦",
+      "url": "https://thediplomat.com/2026/12/the-eu-activates-crypto-anti-circumvention-tool-for-kyrgyzstan/",
+      "source": "The Diplomat",
+      "summary": "欧盟启用针对加密运营商的「反规避」工具，吉尔吉斯斯坦成为首个对象，同时制裁措施影响中亚四国相关银行，体现监管对跨境加密流动的收紧。",
+      "importance": 5
+    }
+  ],
+  "editor_note": "利率收紧与加密反弹并行，黄金承压而风险偏好回升；工业富联五日升势未改，后续关注订单产能进展与加密安全事件影响。",
+  "keywords": [
+    "工业富联",
+    "现货黄金",
+    "比特币",
+    "以太坊",
+    "Solana",
+    "美联储",
+    "日本央行",
+    "加密安全"
+  ],
+  "trading": {
+    "daily_view": "整体偏弱震荡，短期反弹与空头排列并存。关键矛盾是极度恐慌情绪下的反弹能否收复20日均线：需验证BTC 48556、ETH 1479.72、黄金3689.18的得失，以及工业富联38.38能否站上40.07。",
+    "action_assessment": {
+      "dip_buying": "仅小仓试探",
+      "selling": "部分减仓",
+      "summary": "空仓者不宜重仓抄底，仅小仓试探ETH与工业富联：ETH 1565.82已收复sma20 1479.72、5日涨13.18%、RSI 50.7，是五个标的中唯一站上20日线者；工业富联38.38虽MACD金叉（-1.63对-1.73），但仍低于sma20 40.07及sma50 42.8。BTC 47032仍受sma20 48556压制，SOL 60.04贴近sma20 60.45未突破。已有仓位者：黄金跌2.06%、RSI 43.4且破3689.18，建议部分减仓控制风险；BTC、SOL反弹中暂不追加，若BTC失守47000或ETH跌回1479下方则转为谨慎。风险点为加密恐慌贪婪指数仅12、币安63亿美元被盗事件。",
+      "note": null
+    },
+    "market_overview": "【工业富联】收38.38、单日跌0.78%、5日涨3.79%，但距52周高仍回落54.82%；均线呈sma20 40.07 < sma50 42.8 < sma200 57.9的空头排列，RSI 43.1处于中性区偏弱，MACD于-1.6306与信号-1.7266间形成金叉，属超跌后的技术修复而非趋势反转。同日资讯中富国中证消费电子主题ETF联接A净值下跌1.05%，工业富联仅占其净值0.08%，行业资金面仍偏冷；另有行情页面显示其收涨2.46%并给出看跌比例66.82%，与当日读数存在差异，说明多空分歧较大。【国际现货黄金】报3657.75，单日跌2.06%、5日跌2.3%，跌破sma20 3689.18，sma50 3893.51与sma200 4311.54构成明显压制，RSI 43.4，MACD -48.49虽略高于信号-59.21但柱状仍为负值区，趋势标注为bearish；美联储主席沃什强调坚持抑制通胀的立场，对无息资产估值构成约束。【加密】BTC 47032.13涨2.91%、ETH 1565.82涨3.37%、SOL 60.04涨4.07%，但三者仍为均线空头排列；BTC主导率53.4%、ETH 10.8%，加密总市值1.77万亿美元、24小时增3.62%，而恐慌贪婪指数仅12（极度恐慌），显示反弹建立在极端悲观情绪之上，且资讯提及币安发生63亿美元规模盗窃案，偶发性安全事件仍是加密仓位不可忽视的风险源。",
+    "watchlist": [
+      {
+        "symbol": "601138.SS",
+        "display_name": "工业富联",
+        "stance": "偏下行",
+        "rationale": "现价38.38，日跌0.78%、5日反弹3.79%，但仍低于sma20 40.07、sma50 42.8与sma200 57.9，呈标准空头排列，距52周高-54.82%。RSI 43.1处中性偏弱区，MACD -1.6306高于信号-1.7266形成金叉，属超跌修复；信号同时标注金叉与空头排列，动量改善但趋势未改。"
+      },
+      {
+        "symbol": "XAU-SPOT",
+        "display_name": "国际现货黄金",
+        "stance": "偏下行",
+        "rationale": "金价3657.75单日跌2.06%、5日跌2.3%，已跌破sma20 3689.18，与sma50 3893.51、sma200 4311.54保持较大负偏离，空头排列完整，距52周高-34.52%。RSI 43.4仍在中性区下行，MACD -48.49虽弱于前期但位于负值区、柱状未转正，趋势标注bearish，尚无底背离确认。"
+      },
+      {
+        "symbol": "BTC-USD",
+        "display_name": "Bitcoin",
+        "stance": "偏下行",
+        "rationale": "BTC报47032.13，单日涨2.91%、5日涨2.92%，但仍低于sma20 48555.74、sma50 60217.06与sma200 68897.93，空头排列未破，距52周高-51.94%。RSI 37.8处弱势区，MACD -4272.28高于信号-4874.93，柱状收窄显示下跌动量减弱；反弹未收复20日线前，技术结构仍判偏下行。"
+      },
+      {
+        "symbol": "ETH-USD",
+        "display_name": "Ethereum",
+        "stance": "中性",
+        "rationale": "ETH报1565.82，单日涨3.37%、5日涨13.18%，是五个标的中唯一站上sma20 1479.72者；RSI 50.7回到中轴，MACD -78.04显著高于信号-107.78，柱状转强。但价格仍低于sma50 1751.98与sma200 2039.57，距52周高-53.92%，趋势bearish未改，属空头排列中的修复行情，故标中性。"
+      },
+      {
+        "symbol": "SOL-USD",
+        "display_name": "Solana",
+        "stance": "中性",
+        "rationale": "SOL报60.04，单日涨4.07%、5日涨7.61%，贴紧sma20 60.45但尚未有效突破，sma50 71.78与sma200 85.16仍构成上方压制，距52周高-59.49%。RSI 43.4中性偏弱，MACD -4.52高于信号-5.31、柱状改善，反弹动能存在但未确认站上20日线，方向暂按中性处理。"
+      }
+    ],
+    "risk_caveat": "以上均基于公开价格与公开技术指标读数，过去走势不代表未来表现，任何金叉、超卖或站上20日线都可能失效；本内容仅供技术指标解读参考，不构成任何投资建议或买卖依据。",
+    "tickers": [
+      {
+        "symbol": "601138.SS",
+        "displayName": "工业富联",
+        "group": "china-equity",
+        "currency": "CNY",
+        "exchangeName": "SHH",
+        "currentPrice": 38.38,
+        "pct1Day": -0.7755954054003344,
+        "pct5Day": 3.7858314632066943,
+        "pct52WeekHigh": -54.8204826368452,
+        "pct52WeekLow": 9.625821193944601,
+        "sma20": 40.0685001373291,
+        "sma50": 42.79859992980957,
+        "sma200": 57.89725002288819,
+        "rsi14": 43.14090049098688,
+        "macd": -1.630648891037218,
+        "macdSignal": -1.726641575337941,
+        "macdHistogram": 0.09599268430072283,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "macd-bull-cross",
+            "label": "MACD 金叉",
+            "daysAgo": 1
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "XAU-SPOT",
+        "displayName": "国际现货黄金",
+        "group": "commodity-fx",
+        "currency": "USD",
+        "exchangeName": "SPOT",
+        "currentPrice": 3657.75,
+        "pct1Day": -2.057786527250384,
+        "pct5Day": -2.2958557654966563,
+        "pct52WeekHigh": -34.52167842182521,
+        "pct52WeekLow": 6.789384561485466,
+        "sma20": 3689.175012207031,
+        "sma50": 3893.5099951171874,
+        "sma200": 4311.54099609375,
+        "rsi14": 43.41802701577866,
+        "macd": -48.48682013189591,
+        "macdSignal": -59.21119927892579,
+        "macdHistogram": 10.724379147029879,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "displayName": "Bitcoin",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 47032.13,
+        "pct1Day": 2.9085768420376006,
+        "pct5Day": 2.9225110571243382,
+        "pct52WeekHigh": -51.93966724095296,
+        "pct52WeekLow": 15.094485527946034,
+        "sma20": 48555.737890625,
+        "sma50": 60217.05515625,
+        "sma200": 68897.934140625,
+        "rsi14": 37.812257224190205,
+        "macd": -4272.283661738598,
+        "macdSignal": -4874.92843738961,
+        "macdHistogram": 602.6447756510115,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "ETH-USD",
+        "displayName": "Ethereum",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 1565.82,
+        "pct1Day": 3.368572875656213,
+        "pct5Day": 13.183344312957582,
+        "pct52WeekHigh": -53.917976989124774,
+        "pct52WeekLow": 25.715974965996182,
+        "sma20": 1479.7191162109375,
+        "sma50": 1751.98375,
+        "sma200": 2039.571069946289,
+        "rsi14": 50.73203909493563,
+        "macd": -78.03629519124956,
+        "macdSignal": -107.77777256918557,
+        "macdHistogram": 29.741477377936008,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "SOL-USD",
+        "displayName": "Solana",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 60.04,
+        "pct1Day": 4.066961486539604,
+        "pct5Day": 7.610816650109359,
+        "pct52WeekHigh": -59.4915528687861,
+        "pct52WeekLow": 13.275794864402984,
+        "sma20": 60.45150375366211,
+        "sma50": 71.78181671142578,
+        "sma200": 85.15576126098632,
+        "rsi14": 43.35780725966119,
+        "macd": -4.5214978696675985,
+        "macdSignal": -5.312824654551228,
+        "macdHistogram": 0.7913267848836298,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      }
+    ],
+    "crypto_fear_greed": {
+      "value": 12,
+      "classification": "Extreme Fear",
+      "classificationCn": "极度恐慌",
+      "timestamp": "2026-12-19T00:00:00.000Z"
+    },
+    "crypto_global": {
+      "totalMarketCapUsd": 1772218039289.299,
+      "total24hVolumeUsd": 70262701217.84927,
+      "marketCapChangePct24h": 3.6240704836290063,
+      "btcDominance": 53.35597797031536,
+      "ethDominance": 10.800224701832024,
+      "activeCryptocurrencies": 20694
+    },
+    "generated_at": "2026-12-19T10:41:28.615Z"
+  }
+}
