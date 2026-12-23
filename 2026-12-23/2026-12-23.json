@@ -1,0 +1,262 @@
+{
+  "hero_headline": "工业富联回落，黄金静待PCE，加密资产日内普跌",
+  "daily_overview": "工业富联今日收跌2.62%至36.44元，五日累计跌3.5%，公司仅披露与鼎捷数智部分股东续签一致行动协议的治理类公告，AI服务器供应链暂无订单或产能端新信息。宏观上，美联储12月会议声明与经济预测已公布，市场焦点转向即将发布的PCE通胀数据；现货黄金在3605美元附近窄幅整理，五日跌0.9%。加密资产日内同步走弱，BTC报47282美元跌1.5%、ETH报1521美元跌1.5%、SOL报59.11美元跌2.1%，但五日仍录得小幅上涨；以太坊抗量子方案与日本央行再度加息构成中期变量。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "工业富联与鼎捷数智部分股东续签一致行动协议",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202612091832528016.html",
+      "source": "工业富联公告（交易所披露）",
+      "summary": "公司发布签订协议类公告，与鼎捷数智部分股东续签一致行动协议，属股权与治理层面安排，公告未涉及主营业务订单、产能或客户变化；当日工业富联收跌2.62%。",
+      "importance": 4
+    },
+    {
+      "title": "美联储公布12月FOMC声明与经济预测",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "美联储（官方）",
+      "summary": "美联储发布12月8-9日FOMC会议声明，并同步公布会议经济预测摘要，为后续利率路径提供官方基准；两份文件同属该次会议，构成黄金与实际利率定价的核心参照。",
+      "importance": 7
+    },
+    {
+      "title": "黄金与美债窄幅整理，市场等待PCE数据",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "source": "Bloomberg Markets",
+      "summary": "现货黄金在3605美元附近整理，美债收益率区间波动，投资者等待美联储偏好的PCE通胀指标，以判断后续利率路径；报道同时关注油价上行带来的通胀风险。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "以太坊抗量子签名方案倾向大额质押者",
+      "url": "https://www.coindesk.com/zh/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "source": "CoinDesk",
+      "summary": "以太坊核心开发者批准抗量子签名计划，拟由约61.3万名验证者中最多6144名决定区块何时达到最终确认，验证者集中度引发讨论；ETH日内跌约1.5%。",
+      "importance": 6
+    },
+    {
+      "title": "日本央行年内第三次加息，为1989年以来最密集",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "日本央行再次上调政策利率，为年内第三次加息，也是1989年以来加息最密集的一年，以应对通胀压力；日元利率与全球套息交易环境随之变化，对黄金与风险资产定价形成间接影响。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "德媒评英伟达事件：需区分商业与安全利益",
+      "url": "https://www.dw.com/zh/德语媒体：英伟达事件带给德国的警示/a-80271512?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "德国媒体评论称，英伟达事件提示在同中国往来时不应混淆商业利益与安全利益，并称中国经济仍具挑战性；内容属媒体评论而非政策文件，反映AI芯片与服务器出口环境的政策关注。",
+      "importance": 4
+    }
+  ],
+  "editor_note": "五类资产日内普遍偏弱，主线仍是PCE通胀数据与利率预期；工业富联暂无基本面增量，宜以官方公告为准，等待供应链订单信号。",
+  "keywords": [
+    "工业富联",
+    "现货黄金",
+    "PCE通胀",
+    "比特币",
+    "以太坊",
+    "Solana",
+    "FOMC",
+    "AI服务器供应链"
+  ],
+  "trading": {
+    "daily_view": "整体偏弱震荡：工业富联与黄金受均线空头排列压制，加密在极度恐慌中勉强站稳SMA20；核心矛盾在于MACD柱转正的修复动量能否延续，需验证PCE通胀数据与能否收复SMA50。",
+    "action_assessment": {
+      "dip_buying": "仅小仓试探",
+      "selling": "部分减仓",
+      "summary": "空仓者不宜追跌抄底，最多对BTC（47282站上SMA20 46350、5日+3.46%）与ETH（1521高于SMA20 1455、RSI 47.7）小仓试探，跌破SMA20即失效。已有仓位暂不必恐慌清仓，但工业富联36.44远低于SMA200 57.63、黄金3605.6低于SMA200 4288，反弹至SMA20附近可部分减仓；SOL当日-2.15%、动能弱于ETH。恐慌指数10之下，若PCE超预期或BTC失守46350，应优先控制风险。",
+      "note": "以上为技术面条件式判断，不构成投资建议"
+    },
+    "market_overview": "当日市场以通胀数据前的观望为主。美股股指期货小幅走高、美债窄幅波动，投资者等待周三公布的美国PCE通胀报告，以判断美联储新一年是否进一步加息，这一悬念主导风险资产定价。工业富联（601138）呈空头排列：现价36.44，单日-2.62%、5日-3.52%，低于SMA20 39.77、SMA50 41.99、SMA200 57.63，距52周高点-57.1%，但MACD -1.536上穿信号线-1.618形成金叉，属超跌后的动力修复而非趋势反转。国际现货黄金在连续三日下跌后企稳，报3605.6、单日-0.05%，RSI 40.2、MACD仍为负值（-57.15），油价走高加剧通胀风险，金价对加息预期仍高度敏感。加密方面，恐慌贪婪指数10（极度恐慌），加密总市值1.76万亿美元、24小时变动1.85%，BTC主导率53.9%、ETH占比10.6%；BTC 47282（5日+3.46%）与ETH 1521（RSI 47.7）站上SMA20但仍在SMA50/200下方，SOL 59.11当日-2.15%、价格仅略高于SMA20 58.11，弹性与缓冲最弱。以太坊抗量子签名方案属长期结构议题，短期不改变技术面。",
+    "watchlist": [
+      {
+        "symbol": "601138.SS",
+        "display_name": "工业富联(601138.SS)",
+        "stance": "偏下行",
+        "rationale": "现价36.44，单日-2.62%、5日-3.52%，低于SMA20 39.77、SMA50 41.99、SMA200 57.63，呈典型空头排列，距52周高点-57.1%。RSI 38.4偏弱但未进超卖区，MACD -1.536已上穿信号线-1.618形成金叉，说明下跌动量边际收敛；需价格重返SMA20上方且红柱持续放大，才具备由弱反弹转为趋势改善的条件。"
+      },
+      {
+        "symbol": "XAU-SPOT",
+        "display_name": "国际现货黄金(XAU)",
+        "stance": "偏下行",
+        "rationale": "报3605.6，单日-0.05%、5日-0.91%，连续三日下跌后企稳。价格低于SMA20 3695.74、SMA50 3859.03、SMA200 4288.32，空头排列完整；RSI 40.2处弱势区且未超卖，MACD -57.15与信号线-57.19几乎粘合、柱体接近零，动量未进一步恶化。PCE数据公布前上方首道阻力为SMA20 3695.74，未能收复前方向仍偏弱。"
+      },
+      {
+        "symbol": "BTC-USD",
+        "display_name": "比特币(BTC)",
+        "stance": "中性",
+        "rationale": "现价47282.43，单日-1.46%、5日+3.46%，短期反弹使价格站上SMA20 46350，但SMA50 57756与SMA200 68583仍远在上方，空头排列未破。RSI 41.9中性偏弱，MACD -3158已高于信号线-4083，柱体转正显示下行动量收缩。属SMA20上方的超跌修复：守住46350可维持弱反弹，跌破则重回下行结构。"
+      },
+      {
+        "symbol": "ETH-USD",
+        "display_name": "以太坊(ETH)",
+        "stance": "中性",
+        "rationale": "现价1521.46，单日-1.52%、5日+0.44%，价格站上SMA20 1455.18，仍受压于SMA50 1692.83与SMA200 2036.37。RSI 47.7为三只加密标的中最高，MACD -45.95明显高于信号线-76.45，柱体扩张幅度最大，修复动量强于BTC与SOL；但趋势字段仍为bearish，需有效收复SMA50方能确认转强。"
+      },
+      {
+        "symbol": "SOL-USD",
+        "display_name": "Solana(SOL)",
+        "stance": "中性",
+        "rationale": "现价59.11，单日-2.15%为三者最弱、5日+2.45%，价格仅勉强高于SMA20 58.11，SMA50 69.03与SMA200 85.01居于上方，空头排列成立。RSI 43.3中性偏弱，MACD -3.11高于信号线-4.25、柱体转正但幅度有限。价格贴近SMA20意味着容错空间最小，跌破58.11将抵消本轮反弹结构。"
+      }
+    ],
+    "risk_caveat": "以上均为公开行情指标与当日资讯的客观解读，过去走势不代表未来表现，指标读数可能滞后或失效；内容不构成个性化投资建议，仅供技术指标解读参考。",
+    "tickers": [
+      {
+        "symbol": "601138.SS",
+        "displayName": "工业富联",
+        "group": "china-equity",
+        "currency": "CNY",
+        "exchangeName": "SHH",
+        "currentPrice": 36.44,
+        "pct1Day": -2.6189155983407044,
+        "pct5Day": -3.521314380842934,
+        "pct52WeekHigh": -57.10417892878164,
+        "pct52WeekLow": 4.0845472722079395,
+        "sma20": 39.76800003051758,
+        "sma50": 41.99279991149902,
+        "sma200": 57.63095001220703,
+        "rsi14": 38.421586130740394,
+        "macd": -1.5360446491062945,
+        "macdSignal": -1.6180124861378775,
+        "macdHistogram": 0.08196783703158306,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "macd-bull-cross",
+            "label": "MACD 金叉",
+            "daysAgo": 4
+          },
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "XAU-SPOT",
+        "displayName": "国际现货黄金",
+        "group": "commodity-fx",
+        "currency": "USD",
+        "exchangeName": "SPOT",
+        "currentPrice": 3605.600098,
+        "pct1Day": -0.047125296069489994,
+        "pct5Day": -0.912387336007021,
+        "pct52WeekHigh": -35.45522720274963,
+        "pct52WeekLow": 5.266848592782906,
+        "sma20": 3695.740026855469,
+        "sma50": 3859.0260009765625,
+        "sma200": 4288.318493652344,
+        "rsi14": 40.20026806377368,
+        "macd": -57.150716526419274,
+        "macdSignal": -57.19379197128363,
+        "macdHistogram": 0.04307544486435688,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "displayName": "Bitcoin",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 47282.43,
+        "pct1Day": -1.4611048503713955,
+        "pct5Day": 3.4562453568074463,
+        "pct52WeekHigh": -51.68389525508734,
+        "pct52WeekLow": 15.7070061543273,
+        "sma20": 46349.9970703125,
+        "sma50": 57756.370390625,
+        "sma200": 68583.26056640624,
+        "rsi14": 41.88800074663049,
+        "macd": -3158.119893789619,
+        "macdSignal": -4083.116912297598,
+        "macdHistogram": 924.9970185079792,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "ETH-USD",
+        "displayName": "Ethereum",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 1521.46,
+        "pct1Day": -1.5242781623427966,
+        "pct5Day": 0.4401201207009187,
+        "pct52WeekHigh": -55.22349010095271,
+        "pct52WeekLow": 22.15441575134087,
+        "sma20": 1455.1761596679687,
+        "sma50": 1692.8323046875,
+        "sma200": 2036.3655621337891,
+        "rsi14": 47.65322869071193,
+        "macd": -45.950236120928366,
+        "macdSignal": -76.44982243770502,
+        "macdHistogram": 30.499586316776657,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      },
+      {
+        "symbol": "SOL-USD",
+        "displayName": "Solana",
+        "group": "crypto",
+        "currency": "USD",
+        "exchangeName": "CCC",
+        "currentPrice": 59.11,
+        "pct1Day": -2.1475680323487727,
+        "pct5Day": 2.4549982256721523,
+        "pct52WeekHigh": -60.11901549090517,
+        "pct52WeekLow": 11.521189780727191,
+        "sma20": 58.106014823913576,
+        "sma50": 69.03484672546386,
+        "sma200": 85.01176513671875,
+        "rsi14": 43.252515515138505,
+        "macd": -3.1077856569918367,
+        "macdSignal": -4.245710045518024,
+        "macdHistogram": 1.1379243885261872,
+        "trend": "bearish",
+        "rsiState": "normal",
+        "signals": [
+          {
+            "type": "below-sma50-sma200",
+            "label": "空头排列"
+          }
+        ]
+      }
+    ],
+    "crypto_fear_greed": {
+      "value": 10,
+      "classification": "Extreme Fear",
+      "classificationCn": "极度恐慌",
+      "timestamp": "2026-12-23T00:00:00.000Z"
+    },
+    "crypto_global": {
+      "totalMarketCapUsd": 1763105908368.7031,
+      "total24hVolumeUsd": 77149851740.3622,
+      "marketCapChangePct24h": 1.8495481695858063,
+      "btcDominance": 53.936712881959025,
+      "ethDominance": 10.55191042036058,
+      "activeCryptocurrencies": 20618
+    },
+    "generated_at": "2026-12-23T12:13:05.526Z"
+  }
+}
