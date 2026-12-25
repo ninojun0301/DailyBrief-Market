@@ -1,0 +1,1233 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "sourceId": "anysearch-market",
+      "title": "A股调整已近尾声，有望走出独立行情，前提是美股得先跌一把",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7141083.shtml",
+      "excerpt": "晚间有个利好今天怎么走昨天大盘虽然收出了红盘，但大盘量能跌破1.2万亿，创下了2025年6月18日以来的新低，也就是近18个月地量，对比今年1月14日3.94万亿 ... date: 7 hours ago",
+      "publishedAt": "2026-12-25T05:06:28.967Z",
+      "category": "finance",
+      "publisher": "新浪财经",
+      "meta": "AnySearch · 权威媒体",
+      "source": "新浪财经",
+      "summary": "新浪财经文章指出，昨日大盘收红但成交额跌破1.2万亿元，创2025年6月18日以来新低、近18个月地量（今年1月14日曾达3.94万亿元）；文章认为A股调整已近尾声，有望走出独立行情，前提是美股先出现下跌。"
+    },
+    {
+      "sourceId": "openai-news",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "category": "tech",
+      "source": "OpenAI News",
+      "summary": "Meesho 基于 GPT-6.1 Sol 与 Codex SDK 搭建代码审查系统，可自动检测有明确证据的缺陷，并将高风险改动标记后交由人工复核。"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-06-not-much/",
+      "excerpt": "**Meta's Muse Spark 1.2** rapidly rose to frontier-tier with top 5 ranking on Vals Index at **$0.69/test**, being **3x cheaper than Kimi** and **10x+ cheaper than Fable, Opus, and 5.6 Sol**. It achieved **gold-medal-level performance in five STEM Olympiads** with perfect theory scores in APhO and IP",
+      "publishedAt": "2026-08-06T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News",
+      "summary": "Meta 的 Muse Spark 1.2 以每次测试 0.69 美元进入 Vals 指数前五，成本约为 Kimi 的三分之一，更是 Fable、Opus 与 5.6 Sol 的十分之一以下，并在五项 STEM 奥林匹克中达到金牌水平。"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-07-30-not-much/",
+      "excerpt": "**OpenAI** aggressively cut prices for **GPT-5.6 Luna** by 80% and **Terra** by 20%, introducing a faster **Sol Fast** tier with up to 2.5× lower latency at double the price, improving agent workflow costs by roughly 10×. The **ARC-AGI-3** debate highlighted that the complete agent system, including",
+      "publishedAt": "2026-07-30T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News",
+      "summary": "OpenAI 将 GPT-5.6 Luna 降价 80%、Terra 降价 20%，并新推 Sol Fast 档，延迟最多降低 2.5 倍但价格加倍，使智能体工作流成本约改善 10 倍；ARC-AGI-3 相关讨论同步升温。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "excerpt": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role str",
+      "publishedAt": "2026-12-25T11:10:06.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "彭博「Everybody's Business」播客中，Javier Blas与主持人讨论：市场原本预期伊朗长期战争将推动油价突破每桶150美元、重创全球经济，但油价实际并未如预期飙升。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+      "excerpt": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
+      "publishedAt": "2026-12-24T00:06:52.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "彭博报道，油价回落缓解部分通胀担忧，金价上涨；但交易员仍预计美联储将进一步加息。"
+    },
+    {
+      "sourceId": "wsj-markets",
+      "title": "Comex Gold, Silver Settle Lower",
+      "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+      "excerpt": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+      "publishedAt": "2025-01-27T19:01:00.000Z",
+      "category": "finance",
+      "source": "WSJ Markets"
+    },
+    {
+      "sourceId": "wsj-markets",
+      "title": "In China, a Cat-and-Mouse Game to Rein In Crypto",
+      "url": "https://www.wsj.com/articles/china-cryptocurrency-market-trading-restrictions-3e050cd9?mod=rss_markets_main",
+      "excerpt": "Recent court cases reveal how middlemen are facilitating a booming trade, eluding a crackdown.",
+      "publishedAt": "2025-01-26T05:01:00.000Z",
+      "category": "finance",
+      "source": "WSJ Markets"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "excerpt": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "publishedAt": "2026-12-24T05:00:18.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "据《金融时报》报道，在数字资产市场下跌中，美国总统或其家族持有股份的加密项目市值已蒸发约85亿美元。"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "publishedAt": "2026-12-23T00:01:37.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "summary": "BBC Business分析：在大多数商品和服务价格普遍上涨的背景下，电视机反而性价比提升，报道探讨其价格跑赢通胀的原因。"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Which economy did best in 2026?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "excerpt": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+      "publishedAt": "2026-12-20T15:56:00.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Indians are borrowing against their family gold",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+      "excerpt": "Literally",
+      "publishedAt": "2026-12-17T09:35:00.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "excerpt": "A cryptography breakthrough would be the final nail in the coffin",
+      "publishedAt": "2026-12-08T19:02:14.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Bond yields are rising everywhere—except China",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china",
+      "excerpt": "The Chinese central bank has cut interest rates despite itself",
+      "publishedAt": "2026-11-19T10:04:37.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "excerpt": "Federal Reserve issues FOMC statement",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "publishedAt": "2026-11-24T19:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "excerpt": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "publishedAt": "2026-11-18T19:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "excerpt": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "publishedAt": "2026-11-12T17:45:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "excerpt": "Federal Reserve issues FOMC statement",
+      "publishedAt": "2026-10-28T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+      "excerpt": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "publishedAt": "2026-10-13T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+      "excerpt": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "publishedAt": "2026-10-07T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "excerpt": "Federal Reserve issues FOMC statement",
+      "publishedAt": "2026-09-16T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+      "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "publishedAt": "2026-09-16T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+      "excerpt": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "publishedAt": "2026-08-25T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+      "excerpt": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "publishedAt": "2026-08-19T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "excerpt": "Federal Reserve issues FOMC statement",
+      "publishedAt": "2026-07-29T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
+      "excerpt": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+      "publishedAt": "2026-07-14T18:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "federal-reserve-monetary",
+      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+      "excerpt": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+      "publishedAt": "2026-07-09T19:00:00.000Z",
+      "category": "finance",
+      "source": "美联储（官方）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于与鼎捷数智部分股东续签一致行动协议的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202612091832528016.html",
+      "excerpt": "公告类型：签订协议",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：签订协议。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于2026年员工持股计划完成股票购买的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611301832212021.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司投资者关系活动记录表20261123",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611251832039207.html",
+      "excerpt": "公告类型：调研活动",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：调研活动。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司第四届董事会第六次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611241831997265.html",
+      "excerpt": "公告类型：分配预案、董事会决议公告",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：分配预案、董事会决议公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于公司2026年前三季度利润分配方案的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611241831997266.html",
+      "excerpt": "公告类型：分配预案",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：分配预案。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于2026年员工持股计划的进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611201831902177.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于2026年员工持股计划的进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611191831868456.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司员工持股计划信托协议",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611191831868455.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:北京市金杜律师事务所关于富士康工业互联网股份有限公司2026年第二次临时股东会之法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611161831756842.html",
+      "excerpt": "公告类型：法律意见书",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：法律意见书。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年第二次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611161831756841.html",
+      "excerpt": "公告类型：股东大会决议公告",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：股东大会决议公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于召开2026年第三季度业绩说明会的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611161831756840.html",
+      "excerpt": "公告类型：其他",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：其他。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:北京市金杜律师事务所关于富士康工业互联网股份有限公司2026年员工持股计划之法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611121831655506.html",
+      "excerpt": "公告类型：法律意见书",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：法律意见书。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年第二次临时股东会会议资料",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202611091831551183.html",
+      "excerpt": "公告类型：股东大会资料",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：股东大会资料。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司董事会薪酬与考核委员会关于2026年员工持股计划相关事项的核查意见",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250018.html",
+      "excerpt": "公告类型：专项说明/独立意见",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：专项说明/独立意见。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司第四届董事会第五次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250016.html",
+      "excerpt": "公告类型：董事会决议公告",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：董事会决议公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司职工代表大会关于2026年员工持股计划的决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250017.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年员工持股计划(草案)",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250013.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于2027年度“提质增效重回报”行动方案的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250012.html",
+      "excerpt": "公告类型：其他",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：其他。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年员工持股计划(草案)摘要",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250014.html",
+      "excerpt": "公告类型：员工持股计划",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年员工持股计划管理办法",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250015.html",
+      "excerpt": "公告类型：员工持股计划、管理办法/制度",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：员工持股计划、管理办法/制度。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于召开2026年第二次临时股东会的通知",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610301831250010.html",
+      "excerpt": "公告类型：召开股东大会通知",
+      "publishedAt": "2026-10-31T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：召开股东大会通知。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司第四届董事会第四次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610291831168759.html",
+      "excerpt": "公告类型：董事会决议公告",
+      "publishedAt": "2026-10-30T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：董事会决议公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年第三季度报告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610291831168765.html",
+      "excerpt": "公告类型：三季度报告全文",
+      "publishedAt": "2026-10-30T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：三季度报告全文。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于美国国际贸易委员会对公司及控股子公司开展337调查的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202610111830333618.html",
+      "excerpt": "公告类型：其他",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：其他。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202609181829616442.html",
+      "excerpt": "公告类型：股本变动、回购进展情况、回购实施公告",
+      "publishedAt": "2026-09-19T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：股本变动、回购进展情况、回购实施公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于股份回购进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202609021828922529.html",
+      "excerpt": "公告类型：回购进展情况",
+      "publishedAt": "2026-09-03T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：回购进展情况。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司投资者关系活动记录表20260825",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202608261828484856.html",
+      "excerpt": "公告类型：调研活动",
+      "publishedAt": "2026-08-26T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：调研活动。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于以集中竞价交易方式首次回购股份的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202608191828157550.html",
+      "excerpt": "公告类型：回购实施公告",
+      "publishedAt": "2026-08-20T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：回购实施公告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202608181828107814.html",
+      "excerpt": "公告类型：其他",
+      "publishedAt": "2026-08-19T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：其他。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "fii-announcements",
+      "title": "工业富联:富士康工业互联网股份有限公司2026年半年度募集资金存放、管理与实际使用情况的专项报告",
+      "url": "https://data.eastmoney.com/notices/detail/601138/AN202608111827859008.html",
+      "excerpt": "公告类型：募集资金使用情况报告",
+      "publishedAt": "2026-08-12T00:00:00.000Z",
+      "category": "finance",
+      "summary": "公司披露公告，类型：募集资金使用情况报告。",
+      "source": "工业富联公告（交易所披露）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "excerpt": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "publishedAt": "2026-12-21T16:52:41.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）",
+      "summary": "美国证监会起诉新泽西州Holmdel的Broad Street Capital Markets及其创始人兼CEO Andrew Adderly、首席交易员，以及宾夕法尼亚州Huntingdon Valley的注册投顾SRN Advisors及其联合创始人，指控其涉6800万美元欺诈。"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "excerpt": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "publishedAt": "2026-12-18T21:12:39.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "excerpt": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "excerpt": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "publishedAt": "2026-12-16T14:30:24.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "excerpt": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "publishedAt": "2026-12-15T18:00:14.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "excerpt": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "publishedAt": "2026-12-14T16:45:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "excerpt": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "excerpt": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "publishedAt": "2026-12-11T17:39:07.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "excerpt": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "publishedAt": "2026-12-11T16:18:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "excerpt": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "publishedAt": "2026-12-11T15:20:46.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "excerpt": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "publishedAt": "2026-12-10T14:57:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "excerpt": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+      "publishedAt": "2026-12-08T14:06:33.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "excerpt": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "publishedAt": "2026-12-08T12:10:05.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "excerpt": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "publishedAt": "2026-12-07T17:58:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "excerpt": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "publishedAt": "2026-12-07T17:09:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "excerpt": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "publishedAt": "2026-12-04T13:55:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "excerpt": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "publishedAt": "2026-12-04T11:47:02.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "excerpt": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "publishedAt": "2026-12-02T18:15:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "excerpt": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+      "publishedAt": "2026-12-01T21:00:52.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+      "excerpt": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
+      "publishedAt": "2026-11-25T14:10:24.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
+      "excerpt": "The Securities and Exchange Commission today issued a proposal to address the inefficiencies in the current governance and funding model of the Consolidated Audit Trail (CAT). The Commission is proposing to rescind Rule 613 of Regulation NMS, which…",
+      "publishedAt": "2026-11-20T18:03:24.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+      "excerpt": "The Securities and Exchange Commission today announced that it has obtained a temporary restraining order, asset freeze, expedited discovery, and other relief against Indianapolis-based Backward Hat Capital, its co-founders Phillip Williams and Devin…",
+      "publishedAt": "2026-11-20T14:28:28.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+      "excerpt": "The Securities and Exchange Commission today charged eight Colorado-based entities, likely operated by individuals located overseas, for defrauding U.S. investors out of more than $37 million. The defendants allegedly lured investors to believe they were…",
+      "publishedAt": "2026-11-19T14:39:02.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
+      "excerpt": "The Securities and Exchange Commission today proposed rule amendments to make its executive and director compensation disclosure requirements more principles-based and materiality-driven, providing investors with clearer, more concise, and less complex…",
+      "publishedAt": "2026-11-13T16:57:00.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "sec-press",
+      "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+      "excerpt": "The Securities and Exchange Commission today provided its enforcement results for the past fiscal year which ended September 30. Throughout the fiscal year, the SEC’s Division of Enforcement remained focused on its fundamental responsibility: protecting…",
+      "publishedAt": "2026-11-10T16:15:35.000Z",
+      "category": "finance",
+      "source": "美国证监会 SEC（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）",
+      "summary": "欧洲央行官网刊发执行委员会成员伊莎贝尔·施纳贝尔接受德国《法兰克福汇报》采访的内容，未附具体文字摘要。"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）",
+      "summary": "欧洲央行更新银行业宏观审慎政策战略，重点聚焦可释放资本缓冲的累积。"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）",
+      "summary": "欧元体系发布立场文件，就欧盟审慎框架即将进行的改革提出具体建议。"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T13:15:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-14T16:40:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-09T17:30:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T07:30:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "ecb-press",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T08:15:00.000Z",
+      "category": "finance",
+      "source": "欧洲央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+      "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）",
+      "summary": "英国央行公布2026年10月22日董事会会议纪要。董事会为单一董事会，负责制定机构战略与预算，并就资源和人事任命作关键决策；每年至少召开七次会议，由五名执行董事和至多九名非执行董事组成。"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "excerpt": "Statement from the Bank of England",
+      "publishedAt": "2026-12-22T09:10:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）",
+      "summary": "英国央行发布关于Persia International Bank Plc的声明，原文未披露更多细节。"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Minutes of the Money Market Committee meeting – December 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+      "excerpt": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+      "publishedAt": "2026-12-21T12:38:39.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）",
+      "summary": "英国央行公布2026年12月货币市场委员会会议纪要。该委员会是市场参与者与监管当局的论坛，讨论英国无担保存款与融资市场以及证券借贷和回购市场。"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "excerpt": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "excerpt": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "excerpt": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "excerpt": "Exchange of letters between the Governor and the Chancellor",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Monetary Policy Committee dates for 2028",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "excerpt": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Index-linked Treasury Stock",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "excerpt": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
+      "publishedAt": "2026-12-16T14:30:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "excerpt": "Statement from the Bank of England",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "excerpt": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "First meeting of the Systemic Resilience Council",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+      "excerpt": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "excerpt": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "publishedAt": "2026-12-07T08:30:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+      "excerpt": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+      "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "publishedAt": "2026-12-01T13:17:16.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Bank of England statement: Bank Sepah International Plc",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+      "excerpt": "Statement from the Bank of England on Bank Sepah International Plc",
+      "publishedAt": "2026-11-30T09:30:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Payments systems Memorandum of Understanding",
+      "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
+      "excerpt": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
+      "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "publishedAt": "2026-11-26T12:49:47.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Financial Policy Committee Record – November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+      "excerpt": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+      "publishedAt": "2026-11-26T10:30:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Regulators implement growth-friendly securitisation reforms",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+      "excerpt": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+      "publishedAt": "2026-11-25T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
+      "excerpt": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "excerpt": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
+      "publishedAt": "2026-11-23T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+      "excerpt": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
+      "excerpt": "The Market Participants Group (MPG) is a senior-level forum for financial market participants to share their views on relevant themes and narratives in financial markets with members of the Bank of England’s Monetary Policy Committee.",
+      "publishedAt": "2026-11-19T07:30:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
+      "excerpt": "Joint media release",
+      "publishedAt": "2026-11-13T09:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
+      "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
+      "excerpt": "Exchange of letters between the Governor and the Chancellor",
+      "publishedAt": "2026-11-10T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "excerpt": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "publishedAt": "2026-11-05T12:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
+      "excerpt": "The second meeting of the RTGS CHAPS Industry Forum",
+      "publishedAt": "2026-11-04T14:51:45.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
+      "excerpt": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members.",
+      "publishedAt": "2026-11-03T10:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "boe-news",
+      "title": "Minutes of the Meeting of the Court of Directors held on 17 September 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
+      "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+      "publishedAt": "2026-10-29T14:00:00.000Z",
+      "category": "finance",
+      "source": "英国央行（官方）"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德语媒体：英伟达事件带给德国的警示",
+      "url": "https://www.dw.com/zh/德语媒体：英伟达事件带给德国的警示/a-80271512?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "《法兰克福汇报》评论称，英伟达事件带给德国的重要警示是，在同中国打交道时，不应将商业利益和安全利益混为一谈。《焦点》杂志评论称，尽管中国经济已经度过了高速增长的黄金时期，但仍足以对西方世界构成严峻挑战。",
+      "publishedAt": "2026-12-21T15:18:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "德国《法兰克福汇报》评论称，英伟达事件对德国的警示是：与中国打交道时不应将商业利益与安全利益混为一谈。《焦点》杂志则指出，中国经济虽已过高速增长期，仍足以对西方构成严峻挑战。"
+    },
+    {
+      "sourceId": "the-diplomat",
+      "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+      "url": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
+      "excerpt": "The data centers – to be built by an American company – would sit right next door to China.",
+      "publishedAt": "2026-12-24T06:16:00.000Z",
+      "category": "politics",
+      "source": "The Diplomat",
+      "summary": "《外交学人》报道，一项位于尼泊尔山区、价值25亿美元的数据中心提案引发外界审视。该项目将由一家美国公司建设，选址紧邻中国边境。"
+    }
+  ]
+}
